@@ -103,6 +103,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | ConvertKit | Email marketing platform for creators and online businesses | [🔗](https://convertkit.com) |
 | Customer.io | Automated customer engagement platform for personalized messaging | [🔗](https://customer.io) |
 | Drip | Drip is an email marketing and customer relationship management platform | [🔗](https://www.drip.com) |
+| FairValid | Checks supplied email lists before outreach, keeping uncertain results explicit | [🔗](https://fairvalid.com) |
 | GetResponse | Email marketing automation and sales funnel platform | [🔗](https://getresponse.com) |
 | MailScale | MailScale provides AI-driven email infrastructure solutions | [🔗](https://www.mailscale.ai) |
 | Moosend | Email marketing automation platform for businesses | [🔗](https://moosend.com) |
